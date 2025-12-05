@@ -1,0 +1,23 @@
+Package: researchTools
+Title: Utility Functions for General Research Data Analysis
+Version: 0.1.0
+Authors@R: 
+    person("Anna", "Mergoni", , "anna.mergoni@kuleuven.be", role = c("aut", "cre"))
+Description:  collection of simple, intuitive functions useful for 
+    research workflows across academic disciplines. Includes tools for 
+    missing data summaries, outlier flagging, bootstrap confidence 
+    intervals, grouped descriptive statistics, and standardized effect size 
+    calculations. Designed for teaching introductory package development 
+    and for general use by PhD students in the social, natural, and 
+    computational sciences.
+License: MIT
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Imports: 
+    stats,
+    utils
+Suggests:
+    knitr,
+    rmarkdown
+VignetteBuilder: knitr
